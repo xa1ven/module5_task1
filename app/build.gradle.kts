@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.zad5_1"
+    namespace = "com.example.task1"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.zad5_1"
+        applicationId = "com.example.task1"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

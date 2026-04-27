@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "zad5_1"
+rootProject.name = "task1"
 include(":app")
  

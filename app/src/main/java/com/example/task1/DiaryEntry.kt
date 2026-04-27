@@ -1,4 +1,4 @@
-package com.example.zad5_1
+package com.example.task1
 
 data class DiaryEntry(
     val fileName: String,

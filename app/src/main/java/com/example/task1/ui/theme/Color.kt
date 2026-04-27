@@ -1,4 +1,4 @@
-package com.example.zad5_1.ui.theme
+package com.example.task1.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
